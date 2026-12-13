@@ -6,43 +6,54 @@ Holopost brings every mail account into one place, shows each conversation on a 
 
 Holopost is still in development and has not been released yet.
 
-![Holopost in the light theme: a dinner plan between friends shown as one conversation, with the reply box above it](images/mail-light.png)
+## Conversations that read like a chat
 
-## Mail that stays out of the way
+A group thread reads as one conversation: each person's message on its own card, with replies sent from Holopost set off to the right.
 
-- All accounts in one inbox, or one account at a time.
-- A whole conversation on one page, newest first, with the reply box right above it.
-- Mail that matters in Priority, the rest in Regular; Holopost learns from where mail is moved.
-- A few seconds to take a message back after pressing Send.
-- Flags with reminders, one-click unsubscribe, and search.
+<p>
+  <img src="images/group-chat-light.png" width="460" alt="Three short messages in a group conversation: Noor asks about a dry run, Grace answers, and the sent reply sits to the right">
+  <img src="images/priority-list-dark.png" width="300" alt="The message list in the dark theme, with Priority and Regular tabs and conversations grouped under Yesterday and Last week">
+</p>
 
-![Holopost in the dark theme: a meeting invitation with Accept, Tentative, Decline and Follow](images/invitation-dark.png)
+Mail that matters lands in Priority and the rest in Regular, and Holopost learns from where mail is moved. Every account can share one inbox, or be read on its own.
+
+## Quotes keep their context
+
+A reply that quotes a line keeps that line above the answer, so a short reply still makes sense on its own.
+
+<img src="images/quoted-reply-dark.png" width="460" alt="Grace's reply in the dark theme, with the quoted question indented above her answer">
+
+## Code stays readable
+
+Code pasted into a message keeps its fixed-width font and its indentation.
+
+<img src="images/code-block-light.png" width="460" alt="A message with a short piece of code in a fixed-width font, lines and indentation kept">
 
 ## A calendar that keeps up
 
-- Day, week and month, with events moved and resized by dragging.
-- Repeating events, alerts and time zones.
-- Meeting invitations answered from the mail itself: Accept, Tentative or Decline, with a comment for the organiser.
+Meeting invitations are answered from the mail itself: Accept, Tentative or Decline, with a comment for the organiser if wanted. Day, week and month views show work and personal calendars side by side, and events move by dragging.
 
-![The week view, with work and personal calendars side by side](images/calendar-light.png)
+<p>
+  <img src="images/invitation-dark.png" width="440" alt="A meeting invitation in the dark theme, with time, place, organiser, attendees and the Follow, Decline, Tentative and Accept buttons">
+  <img src="images/week-light.png" width="330" alt="Four days of the week view with work and personal events and tasks due at the top">
+</p>
 
 ## Contacts and tasks, kept together
 
-- Address books with favourites, pictures and contact lists for group mail.
-- Tasks with due dates, priority, repeats and progress, shown in the calendar when wanted.
-- Synchronised with the account's server, Nextcloud included, or kept on the device alone.
+Tasks fall into Overdue, Today and Upcoming, with priority and repeats at a glance. Contacts keep mail and phone one click away, with favourites at the top. Both sync with the account's server, Nextcloud included, or stay on the device alone.
 
-![Tasks sorted into Overdue, Today and Upcoming, with one task open beside the list](images/tasks-dark.png)
-
-![A contact page with mail, phone and favourites](images/contacts-light.png)
+<p>
+  <img src="images/tasks-dark.png" width="300" alt="The task list in the dark theme, sorted into Overdue, Today and Upcoming">
+  <img src="images/contact-light.png" width="380" alt="A contact page with buttons to email, call and remove the favourite, and the contact's address and phone number">
+</p>
 
 ## Made to fit
 
-- Light and dark themes and a choice of accent colour.
-- Ten languages, with dates written the way the region writes them.
-- Accounts and settings can follow along to another computer in an encrypted profile.
-- Optional AI help from a service of one's own choosing: junk and phishing warnings, reply drafts and calendar events from mail. Off until switched on.
-- Made for Windows, Linux and Android phones.
+Light, dark or following the system, with a choice of accent colour and font. Ten languages, with dates written the way the region writes them. Accounts and settings can follow along to another computer in an encrypted profile. Optional AI help, from a service of one's own choosing, warns about junk and phishing and drafts replies; it is off until switched on.
+
+<img src="images/appearance-dark.png" width="460" alt="The appearance settings in the dark theme: Light, Dark and System, the colour theme and the font">
+
+Made for Windows, Linux and Android phones.
 
 ---
 
