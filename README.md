@@ -24,15 +24,9 @@ A thread opens in the message list to show every reply, newest first, each with 
 
 <img src="images/thread-list-dark.png" alt="The Priority list with the Harbour clean-up thread opened to its nine messages from five people">
 
-## Quotes and code in the editor
-
-The editor has buttons for a quoted passage and for a code block. A quote gets a bar beside it; a code block gets a language and its colours.
-
-<img src="images/editor-formatting-dark.png" alt="The message editor with a quoted line marked by a bar and a C# code block, with the Quote and Code buttons in the toolbar">
-
 ## Code stays readable
 
-Code arrives in its own framed box, coloured for its language, with its lines and indentation kept.
+Code arrives in its own framed box, coloured for its language, with its lines and indentation kept. The editor has buttons for quotes and code blocks.
 
 <img src="images/code-dark.png" alt="A sent message to Noah Price with a quoted line and a coloured C# method in a framed box">
 
