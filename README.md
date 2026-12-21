@@ -1,22 +1,22 @@
 <div align="center">
 <img src="images/logo.png" width="160" alt="Holopost logo">
 <h1>Holopost</h1>
-<p>All your mail, your calendar, your contacts and your to-do list in one calm app, on your PC and on your phone.</p>
+<p>Mail, calendar, contacts, tasks and chat in one calm app, on your PC and your phone.</p>
 <p><a href="https://github.com/0z00z0/holopost-releases/releases/latest"><b>Download the newest release</b></a> · Windows, Android and Linux</p>
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Your mail sorts itself</h3><p>Important mail comes first. Holopost learns from what you move, and follows your own rules.</p></td>
-<td width="50%" valign="top"><h3>From mail to calendar</h3><p>Accept a meeting straight from the invitation. With AI on, dates in ordinary mail are suggested too.</p></td>
+<td width="50%" valign="top"><h3>One app for the whole day</h3><p>Mail, meetings, to-dos, people and chat, side by side.</p></td>
+<td width="50%" valign="top"><h3>The mail that matters, first</h3><p>Holopost learns from what you move, and the rest waits its turn.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Conversations that read like a chat</h3><p>A long thread becomes one page, with a colour for each person.</p></td>
-<td width="50%" valign="top"><h3>Your day in one place</h3><p>Meetings, to-dos and people are one click from the mail.</p></td>
+<td width="50%" valign="top"><h3>All your accounts together</h3><p>Work and private in one inbox, from almost any email provider.</p></td>
+<td width="50%" valign="top"><h3>Long threads made easy</h3><p>A conversation reads like a chat, with a colour for each person.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>The same app on PC and phone</h3><p>Windows, Linux and Android, with your settings carried along.</p></td>
-<td width="50%" valign="top"><h3>Yours alone</h3><p>No sign-up, no advertising and no Holopost server in between.</p></td>
+<td width="50%" valign="top"><h3>Invited? One click</h3><p>Say yes in the mail, and the meeting is in your week.</p></td>
+<td width="50%" valign="top"><h3>Nobody in between</h3><p>No sign-up, no ads, no tracking. Your mail stays between you and your provider.</p></td>
 </tr>
 </table>
 
@@ -25,50 +25,50 @@
 <p align="center">
 <img src="images/mail-conversation.png" alt="The mail window: the message list on the left, and a group conversation about a harbour clean-up shown as chat bubbles, own reply on the right.">
 <br>
-<em>A group conversation reads like a chat, with every reply in place.</em>
+<em>Every reply in one flow, without the piles of quoted text.</em>
 </p>
 <br>
 
 <p align="center">
 <img src="images/invitation.png" alt="A meeting invitation with time, room, organiser, who has accepted, and the Follow, Decline, Tentative and Accept buttons.">
 <br>
-<em>Invitations show who is coming and are answered with one click.</em>
+<em>See who is coming, then answer on the spot.</em>
 </p>
 <br>
 
 <p align="center">
 <img src="images/calendar-week.png" alt="The calendar week with work meetings in blue, personal plans in green, and the week's to-dos at the top of each day.">
 <br>
-<em>Work and home in one week, with the to-dos due on each day.</em>
+<em>Work and home in one week, to-dos included.</em>
 </p>
 <br>
 
 <p align="center">
 <img src="images/tasks.png" alt="The task list sorted into Overdue, Today and Upcoming, with a Work list and a Home list.">
 <br>
-<em>Tasks sort themselves into Overdue, Today and Upcoming.</em>
+<em>What is late, what is today and what can wait.</em>
 </p>
 <br>
 
 <p align="center">
 <img src="images/contacts.png" alt="A contact card with phone, e-mail and the latest mail exchanged with that person, beside the contact list with favourites first.">
 <br>
-<em>Each contact shows the latest mail you have exchanged.</em>
+<em>Who they are and what was last said, on one card.</em>
 </p>
 <br>
 
 <p align="center">
 <img src="images/chat.png" alt="Chat: a group conversation about climbing on Thursday, next to the list of conversations.">
 <br>
-<em>Chat with family and friends through a Nextcloud server.</em>
+<em>Family and friends, one tap from the inbox, through Nextcloud.</em>
 </p>
 <br>
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="images/phone-mail.png" alt="The inbox on a phone, grouped into Today and Week."><br><em>The inbox on the phone.</em></td>
-<td width="33%" align="center"><img src="images/phone-agenda.png" alt="The agenda on a phone: today's meetings and to-dos, then tomorrow's."><br><em>The agenda: today first.</em></td>
-<td width="33%" align="center"><img src="images/phone-thread-light.png" alt="A conversation on a phone in the light theme, own reply in the theme colour."><br><em>Light or dark, your choice.</em></td>
+<td width="33%" align="center"><img src="images/phone-mail.png" alt="The inbox on a phone, grouped into Today and Week."><br><em>The inbox in your pocket.</em></td>
+<td width="33%" align="center"><img src="images/phone-agenda.png" alt="The agenda on a phone: today's meetings and to-dos, then tomorrow's."><br><em>Today first.</em></td>
+<td width="33%" align="center"><img src="images/phone-thread-light.png" alt="A conversation on a phone in the light theme, own reply in the theme colour."><br><em>Light or dark.</em></td>
 </tr>
 </table>
 <br>
@@ -76,7 +76,7 @@
 <p align="center">
 <img src="images/appearance.png" alt="The appearance settings: Light, Dark or System, the colour theme, and the font.">
 <br>
-<em>Pick light, dark or the system's choice, a colour and a font.</em>
+<em>Make it yours: theme, colour and font.</em>
 </p>
 <br>
 
