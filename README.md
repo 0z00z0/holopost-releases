@@ -1,5 +1,6 @@
 <div align="center">
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset="images/title-dark.png"><img src="images/title-light.png" width="640" alt="Holopost"></picture></h1>
+<h3>Your day, one app</h3>
 <p>Mail, calendar, contacts, tasks and chat in one calm app, on your PC and your phone.</p>
 <p><a href="https://github.com/0z00z0/holopost-releases/releases/latest"><b>Download the newest release</b></a> · Windows, Android and Linux</p>
 </div>
