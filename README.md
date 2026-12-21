@@ -7,16 +7,16 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Every account in one inbox</h3><p>Work and private mail side by side, with the important mail first.</p></td>
-<td width="50%" valign="top"><h3>Conversations that read like a chat</h3><p>A long thread becomes one page, with a colour for each person.</p></td>
+<td width="50%" valign="top"><h3>Your mail sorts itself</h3><p>Important mail comes first. Holopost learns from what you move, and follows your own rules.</p></td>
+<td width="50%" valign="top"><h3>From mail to calendar</h3><p>Accept a meeting straight from the invitation. With AI on, dates in ordinary mail are suggested too.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Say yes to a meeting from the mail</h3><p>Accept, Tentative or Decline, and it lands in your calendar.</p></td>
+<td width="50%" valign="top"><h3>Conversations that read like a chat</h3><p>A long thread becomes one page, with a colour for each person.</p></td>
 <td width="50%" valign="top"><h3>Your day in one place</h3><p>Meetings, to-dos and people are one click from the mail.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>The same app on PC and phone</h3><p>Windows, Linux and Android, with your settings carried along.</p></td>
-<td width="50%" valign="top"><h3>Yours alone</h3><p>No sign-up and no Holopost server. Your mail goes only between the app and your own provider.</p></td>
+<td width="50%" valign="top"><h3>Yours alone</h3><p>No sign-up, no advertising and no Holopost server in between.</p></td>
 </tr>
 </table>
 
@@ -80,24 +80,38 @@
 </p>
 <br>
 
+## A helping hand from AI
+
+Optional, and off until you switch it on. You choose the AI service, and mail text goes to it only then.
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>Warnings about scams</h3><p>Junk, phishing and forged senders are marked in new mail.</p></td>
+<td width="50%" valign="top"><h3>Tidy folders</h3><p>Newsletters, receipts and notices can move to folders of their own.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Appointments suggested</h3><p>A date in a mail becomes a suggested calendar entry, added only when you say so.</p></td>
+<td width="50%" valign="top"><h3>A draft to start from</h3><p>Write a few words and get a reply to adjust and send.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Old codes cleared away</h3><p>Mail with one-time codes goes to the Trash once the code has expired.</p></td>
+</tr>
+</table>
+
 ## In short
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Mail</h3><p>Any IMAP account, Gmail with Google sign-in. One combined inbox, folders, search, flags with reminders, and a few seconds to take back a sent mail.</p></td>
-<td width="50%" valign="top"><h3>Sorting</h3><p>Priority and Regular, learned from how you move mail, plus your own rules.</p></td>
-</tr>
-<tr>
+<td width="50%" valign="top"><h3>Mail</h3><p>Works with almost every email provider, Gmail included. One combined inbox, folders, search, reminders on flagged mail, and a few seconds to take back a sent mail.</p></td>
 <td width="50%" valign="top"><h3>Calendar</h3><p>Agenda, day, week, month and year. Server calendars, Nextcloud included, and on the phone also the phone's own calendars.</p></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><h3>Tasks and contacts</h3><p>Synced with your server, or kept on the device alone.</p></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><h3>Chat</h3><p>Nextcloud Talk conversations beside the mail, with notices on the phone.</p></td>
-<td width="50%" valign="top"><h3>Home and Work</h3><p>Home shows fewer controls; Work shows them all.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Moves with you</h3><p>Accounts and settings travel to your next device in an encrypted profile.</p></td>
-<td width="50%" valign="top"><h3>Optional AI</h3><p>Junk warnings and reply drafts from a service you choose. Off until you switch it on.</p></td>
+<td width="50%" valign="top"><h3>Home and Work</h3><p>Home shows fewer controls; Work shows them all.</p></td>
+<td width="50%" valign="top"><h3>Moves with you</h3><p>Accounts and settings follow you to your next device, locked with encryption.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>Twelve languages</h3><p>Dates and times written the way your region writes them.</p></td>
@@ -113,7 +127,7 @@
 
 <img src="https://github.com/0z00z0/holopost-releases/releases/latest/download/holopost-obtainx-qr.png" alt="QR code that adds Holopost to ObtainX" width="200">
 
-Without ObtainX: [download the APK](https://github.com/0z00z0/holopost-releases/releases/latest/download/Holopost-android-arm64.apk).
+Without ObtainX: [download the app file](https://github.com/0z00z0/holopost-releases/releases/latest/download/Holopost-android-arm64.apk).
 
 ---
 
