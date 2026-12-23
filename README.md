@@ -121,11 +121,11 @@ Optional, and off until you switch it on. You choose the AI service, and mail te
 
 ## Install on Android with ObtainX
 
-1. Install [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest) (also on [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/)).
-2. Scan the code with the phone, or [open the link on the phone](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/0z00z0/holopost-releases). By hand, add `https://github.com/0z00z0/holopost-releases`.
+1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps Holopost up to date.
+2. Scan the code with the phone camera.
 3. Tap Add, then Install.
 
-<img src="https://github.com/0z00z0/holopost-releases/releases/latest/download/holopost-obtainx-qr.png" alt="QR code that adds Holopost to ObtainX" width="200">
+<img src="images/holopost-obtainx-qr.svg" alt="QR code that adds Holopost to ObtainX" width="240">
 
 Without ObtainX: [download the app file](https://github.com/0z00z0/holopost-releases/releases/latest/download/Holopost-android-arm64.apk).
 
