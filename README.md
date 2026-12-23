@@ -3,7 +3,18 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="images/slogan-dark.png"><img src="images/slogan-light.png" width="580" alt="Your day, one app"></picture></p>
 <p>Mail, calendar, contacts, tasks and chat in one calm app, on your PC and your phone.</p>
 <p><a href="https://github.com/0z00z0/holopost-releases/releases/latest"><b>Download the newest release</b></a> · Windows, Android and Linux</p>
+<p><sub><a href="https://0z0.xyz/holopost/">More about Holopost on 0z0.xyz</a></sub></p>
 </div>
+
+## On Android, with updates
+
+1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps Holopost up to date.
+2. Scan the code with the phone camera.
+3. Tap Add, then Install.
+
+<img src="images/holopost-obtainx-qr.svg" alt="QR code that adds Holopost to ObtainX" width="240">
+
+Without ObtainX: [download the app file](https://github.com/0z00z0/holopost-releases/releases/latest/download/Holopost-android-arm64.apk).
 
 <table>
 <tr>
@@ -118,16 +129,6 @@ Optional, and off until you switch it on. You choose the AI service, and mail te
 <td width="50%" valign="top"><h3>Signed updates</h3><p>The Windows app updates itself; on Android, ObtainX keeps it current.</p></td>
 </tr>
 </table>
-
-## Install on Android with ObtainX
-
-1. Get [ObtainX](https://github.com/bikram-agarwal/ObtainX/releases/latest), a free app that keeps Holopost up to date.
-2. Scan the code with the phone camera.
-3. Tap Add, then Install.
-
-<img src="images/holopost-obtainx-qr.svg" alt="QR code that adds Holopost to ObtainX" width="240">
-
-Without ObtainX: [download the app file](https://github.com/0z00z0/holopost-releases/releases/latest/download/Holopost-android-arm64.apk).
 
 ---
 
